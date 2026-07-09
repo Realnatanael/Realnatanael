@@ -2,12 +2,7 @@
 
 Tech recruiters🧑‍💻 or code-stealing stalkers🕵️‍♂️ are welcome on this profile!!!✨
 
-<div>
-  <a href="https://github.com/Realnatanael">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=realnatanael&show_icons=true&theme=dark&include_all_commits-true&count_private-true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realnatanael&layout=compact&theme=dark"/>
-</div>
-
+[![Linguagens mais usadas](https://helio-github-stats.vercel.app/api/top-langs?username=realnatanael&layout=compact&stats_format=percentages&theme=dark&hide_border=true&border_radius=4.1&card_width=466&locale=pt-br&custom_title=Linguagens+mais+usadas&hide=scss&langs_count=20)](https://nice-readme.vercel.app/top-langs)
 ### 🧑🏾‍💻Currently I'm dedicating my learning📈/studs📚 in the following...
 #### languages:
 <div style="display: inline_block"><br>

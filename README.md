@@ -28,7 +28,6 @@ Welcome on this profile!!!✨
 #### frameworks: 
   <div style="display: inline_block"><br>  <img align="center" alt="type" height="70" width="65"src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
 </div>
-  
 
 
 ## Projects Deploy:
